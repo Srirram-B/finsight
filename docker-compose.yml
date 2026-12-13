@@ -1,0 +1,23 @@
+# Local infrastructure for FinSight.
+# Only the database runs in Docker; the Python app runs on your machine with uv.
+services:
+  db:
+    image: pgvector/pgvector:pg16        # Postgres 16 with the pgvector extension pre-installed
+    container_name: finsight-db
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-finsight}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-finsight}
+      POSTGRES_DB: ${POSTGRES_DB:-finsight}
+    ports:
+      - "5433:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data                         # data survives container restarts
+      - ./infra/postgres/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-finsight} -d ${POSTGRES_DB:-finsight}"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  pgdata:

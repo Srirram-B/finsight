@@ -1,0 +1,20 @@
+# Dev log
+
+## 2026-12-09 / 10 — Day 1
+- Learned: embeddings, vectors vs chunks vs dimensions, cosine similarity, HNSW, why pgvector, where embeddings fail (exact terms → hybrid search later).
+- Wrote: project spec 000, vector-storage spec 001, ADRs 001–004.
+- Built: Component 1 — Docker Compose (Postgres 16 + pgvector), settings, async DB session, `/health` endpoint, acceptance test.
+- Open: ADR-005 LLM choice — benchmark Ollama 3B vs 8B on the laptop before Day 2.
+
+## 2026-12-11 / 12 — Day 1 (continued)
+- Component 1 passed on the laptop after a fix: a Windows Postgres was already using port 5432, so the app logged in to the wrong database (503 "unreachable"). Moved the Docker database to port 5433.
+- Learned: image vs container, ports, how a health check catches configuration problems.
+- Built: Component 2 — SQLAlchemy models `documents` and `chunks` (vector(384) + HNSW cosine index), Alembic migration 0001, schema tests (vector column, cascade delete T4, wrong vector size rejected).
+- Component 2 passed on the laptop (4 tests); tried migration downgrade and upgrade.
+
+## 2026-12-12 — Day 1 (continued)
+- Built: Component 3 — `Embedder` interface and `BgeEmbedder` (sentence-transformers, CPU, normalised vectors, query prefix only on questions), `get_embedder()` loads the model once. Tests T1 (384 numbers, length 1) and T2 (similar meanings score higher). Demo script `scripts/similarity_demo.py`.
+- Component 3 passed on the laptop (7 tests). Demo, "How did sales change?": Sales increased 0.73 · Revenue grew 0.59 · Operating margin fell 0.58 · Dividend 0.42 · Cat 0.32. Same order with and without the query prefix.
+- Learned: scores are relative, not absolute (even "cat" scores 0.32), so a "not found" cut-off must be calibrated on real data; embeddings rank by topic, so "margin fell" sits close to "revenue grew" (motivates reranking in Week 2).
+- Built: Component 4 — `VectorStore.add_chunks` (embeds in a thread, inserts rows, caller commits) and `VectorStore.search` (pgvector `<=>` cosine distance, joins documents for citations, returns score = 1 − distance, best first). Tests T3 (sales question finds revenue in top 3), citation + sorted scores, T5 (empty database → empty list). Demo `scripts/search_demo.py`.
+- TODO: give tests their own database (they currently empty the dev tables).
