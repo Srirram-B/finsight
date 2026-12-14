@@ -18,3 +18,10 @@
 - Learned: scores are relative, not absolute (even "cat" scores 0.32), so a "not found" cut-off must be calibrated on real data; embeddings rank by topic, so "margin fell" sits close to "revenue grew" (motivates reranking in Week 2).
 - Built: Component 4 — `VectorStore.add_chunks` (embeds in a thread, inserts rows, caller commits) and `VectorStore.search` (pgvector `<=>` cosine distance, joins documents for citations, returns score = 1 − distance, best first). Tests T3 (sales question finds revenue in top 3), citation + sorted scores, T5 (empty database → empty list). Demo `scripts/search_demo.py`.
 - TODO: give tests their own database (they currently empty the dev tables).
+
+## 2026-12-13 / 14 — Day 2
+- Wrap-up of Day 1: project moved to C:\Users\sriram\projects\finsight, first commit, pushed to GitHub.
+- Learned: tokens, context window, system/user/assistant messages, temperature, streaming, structured output, hallucination, model size.
+- Benchmark (scripts/llm_benchmark.py): llama3.2:3b fast but broke rules; qwen2.5:7b slower but reliable → ADR-005.
+- First hands-on code change: stricter "not found" check in the benchmark (found=false must cite no pages) — dropped llama3.2:3b from 10/10 to 5/10.
+- Built: Component 5 — LLM gateway (generate, stream, generate_structured with one retry), usage log in logs/llm_calls.jsonl, spec 002, ADR-005, ADR-006, tests T1–T8 (fake-model tests for retries and errors).
