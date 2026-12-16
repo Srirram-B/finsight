@@ -7,8 +7,6 @@ is a detail of this file, so the model can be swapped without touching other cod
 from functools import lru_cache
 from typing import Protocol
 
-from sentence_transformers import SentenceTransformer
-
 from app.core.config import get_settings
 
 
@@ -30,6 +28,10 @@ class BgeEmbedder:
     """bge-small-en-v1.5 running locally on the CPU through sentence-transformers."""
 
     def __init__(self, model_name: str, query_prefix: str = "") -> None:
+        # Imported here, not at the top of the file: loading PyTorch takes seconds,
+        # and modules that only need the Embedder interface should not pay for it.
+        from sentence_transformers import SentenceTransformer
+
         # First run downloads the model (~130 MB) into the Hugging Face cache; later runs load it from disk.
         self._model = SentenceTransformer(model_name, device="cpu")
         self._query_prefix = query_prefix

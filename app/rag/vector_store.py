@@ -39,8 +39,13 @@ class VectorStore:
         self._session = session
         self._embedder = embedder
 
-    async def add_chunks(self, document_id: uuid.UUID, chunks: list[ChunkInput]) -> list[uuid.UUID]:
-        """Embed the chunks and add them to the session. The caller commits (one transaction per upload)."""
+    async def add_chunks(
+        self, document_id: uuid.UUID, chunks: list[ChunkInput], start_index: int = 0
+    ) -> list[uuid.UUID]:
+        """Embed the chunks and add them to the session. The caller commits (one transaction per upload).
+
+        start_index: position of the first chunk in the document, so batches keep counting (0, 1, 2, ...).
+        """
         if not chunks:
             return []
 
@@ -58,7 +63,7 @@ class VectorStore:
                 page_number=chunk.page_number,
                 embedding=vector,
             )
-            for index, (chunk, vector) in enumerate(zip(chunks, vectors, strict=True))
+            for index, (chunk, vector) in enumerate(zip(chunks, vectors, strict=True), start=start_index)
         ]
         self._session.add_all(rows)
         await self._session.flush()  # sends the INSERTs so the database fills in the ids
