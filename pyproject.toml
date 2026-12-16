@@ -12,6 +12,7 @@ dependencies = [
     "pgvector>=0.5.1",
     "pydantic-settings>=2.16.4",
     "pymupdf>=2.2",
+    "python-multipart>=0.0.34",
     "sentence-transformers>=6.3.0",
     "sqlalchemy[asyncio]>=2.1.10",
     "uvicorn[standard]>=0.56.0",

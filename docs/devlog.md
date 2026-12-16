@@ -25,3 +25,12 @@
 - Benchmark (scripts/llm_benchmark.py): llama3.2:3b fast but broke rules; qwen2.5:7b slower but reliable → ADR-005.
 - First hands-on code change: stricter "not found" check in the benchmark (found=false must cite no pages) — dropped llama3.2:3b from 10/10 to 5/10.
 - Built: Component 5 — LLM gateway (generate, stream, generate_structured with one retry), usage log in logs/llm_calls.jsonl, spec 002, ADR-005, ADR-006, tests T1–T8 (fake-model tests for retries and errors).
+
+## 2026-12-15 / 16 / 17 — Day 3
+- Built: Component 7 (PDF reader, PyMuPDF, ADR-007), Component 8 (sentence-aware chunker, bge tokenizer, overlap, never crosses a page), Component 9 (ingestion in one transaction, batches of 128, re-ingest replaces; scripts ingest / ask_report / inspect_pdf / chunk_preview).
+- My code: Unicode NFKC fix for ligatures ("proﬁt" → "profit") found in the real report; test T5 (no chunk mixes two pages).
+- Real report: TCS Integrated Annual Report FY26 loaded. "What was the revenue growth?" → p.58 first: "revenue grew 4.6% in FY 2026, compared to 6.0%". Found: printed page 99 = PDF page 69 (30-page offset), headers glued into chunks, ₹ read as "H" on some pages, tables flattened.
+
+## 2026-12-17 — Day 4
+- Wrote FinSight's system prompt (7 rules) myself.
+- Built: Component 10 (prompt builder: numbered sources inside <sources>), Component 11 (answer service: citations checked by code, made-up source numbers removed, no proof → "Not found"), Component 12 (API: POST /ask, POST /documents; 503 when the LLM is down, 400 for non-PDFs, 422 for bad input), spec 004.
