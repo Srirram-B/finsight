@@ -34,3 +34,8 @@
 ## 2026-12-17 — Day 4
 - Wrote FinSight's system prompt (7 rules) myself.
 - Built: Component 10 (prompt builder: numbered sources inside <sources>), Component 11 (answer service: citations checked by code, made-up source numbers removed, no proof → "Not found"), Component 12 (API: POST /ask, POST /documents; 503 when the LLM is down, 400 for non-PDFs, 422 for bad input), spec 004.
+
+## 2026-12-17 — Day 5
+- Golden set: 32 questions (26 answerable, 6 not in the report) built from the real TCS FY26 PDF; expected pages found by searching the extracted text.
+- Built: evals/metrics.py, evals/run_evals.py (retrieval and full modes, reports saved), tests/conftest.py (separate test database), spec 005.
+- My code: citation_precision (test-first: the tests were written before the function).

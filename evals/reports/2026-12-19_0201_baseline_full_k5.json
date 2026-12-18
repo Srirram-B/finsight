@@ -1,0 +1,931 @@
+{
+  "label": "baseline",
+  "mode": "full",
+  "k": 5,
+  "summary": {
+    "questions": 32,
+    "hit@5": 0.731,
+    "MRR": 0.622,
+    "avg_seconds": 19.319,
+    "answer_accuracy": 0.654,
+    "not_found_accuracy": 0.833,
+    "wrongly_not_found": 5,
+    "citation_precision": 0.679
+  },
+  "records": [
+    {
+      "id": "rev_growth",
+      "question": "What was TCS's revenue growth in FY 2026?",
+      "answerable": true,
+      "expected_pages": [
+        8,
+        23,
+        24,
+        36,
+        58
+      ],
+      "retrieved_pages": [
+        58,
+        24,
+        24,
+        56,
+        54
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "answer": "TCS’ revenue grew 4.6% in FY 2026, compared to 6.0% in the prior year.",
+      "found": true,
+      "cited_pages": [
+        58
+      ],
+      "input_tokens": 1859,
+      "output_tokens": 46,
+      "correct": true,
+      "citation_precision": 1.0,
+      "seconds": 52.6
+    },
+    {
+      "id": "rev_total",
+      "question": "What was TCS's consolidated revenue for fiscal 2026?",
+      "answerable": true,
+      "expected_pages": [
+        8,
+        24,
+        58,
+        69
+      ],
+      "retrieved_pages": [
+        58,
+        58,
+        24,
+        24,
+        36
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "answer": "₹2,67,021 crore",
+      "found": true,
+      "cited_pages": [
+        58,
+        58,
+        36
+      ],
+      "input_tokens": 1925,
+      "output_tokens": 33,
+      "correct": true,
+      "citation_precision": 0.6666666666666666,
+      "seconds": 20.4
+    },
+    {
+      "id": "op_margin",
+      "question": "What was TCS's operating margin in FY 2026?",
+      "answerable": true,
+      "expected_pages": [
+        8,
+        23,
+        24,
+        58
+      ],
+      "retrieved_pages": [
+        24,
+        58,
+        24,
+        24,
+        58
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "answer": "25.0%",
+      "found": true,
+      "cited_pages": [
+        24,
+        58
+      ],
+      "input_tokens": 1728,
+      "output_tokens": 24,
+      "correct": true,
+      "citation_precision": 1.0,
+      "seconds": 19.0
+    },
+    {
+      "id": "net_income",
+      "question": "What was TCS's net income in FY 2026?",
+      "answerable": true,
+      "expected_pages": [
+        8,
+        35,
+        36,
+        58
+      ],
+      "retrieved_pages": [
+        24,
+        24,
+        58,
+        24,
+        58
+      ],
+      "hit": true,
+      "reciprocal_rank": 0.3333333333333333,
+      "answer": "₹52,820 H crore",
+      "found": true,
+      "cited_pages": [
+        58
+      ],
+      "input_tokens": 1862,
+      "output_tokens": 31,
+      "correct": true,
+      "citation_precision": 1.0,
+      "seconds": 16.3
+    },
+    {
+      "id": "ni_growth",
+      "question": "By how much did TCS's net income grow in FY 2026?",
+      "answerable": true,
+      "expected_pages": [
+        8,
+        58
+      ],
+      "retrieved_pages": [
+        24,
+        24,
+        58,
+        24,
+        56
+      ],
+      "hit": true,
+      "reciprocal_rank": 0.3333333333333333,
+      "answer": "Not found in the uploaded documents.",
+      "found": false,
+      "cited_pages": [],
+      "input_tokens": 1799,
+      "output_tokens": 69,
+      "correct": false,
+      "citation_precision": null,
+      "seconds": 17.6
+    },
+    {
+      "id": "net_margin",
+      "question": "What was TCS's net margin in FY 2026?",
+      "answerable": true,
+      "expected_pages": [
+        5,
+        8,
+        58
+      ],
+      "retrieved_pages": [
+        24,
+        58,
+        24,
+        24,
+        58
+      ],
+      "hit": true,
+      "reciprocal_rank": 0.5,
+      "answer": "25.0% [1]",
+      "found": true,
+      "cited_pages": [
+        24
+      ],
+      "input_tokens": 1862,
+      "output_tokens": 29,
+      "correct": false,
+      "citation_precision": 0.0,
+      "seconds": 12.4
+    },
+    {
+      "id": "prior_growth",
+      "question": "What was TCS's revenue growth in the previous year, FY 2025?",
+      "answerable": true,
+      "expected_pages": [
+        58
+      ],
+      "retrieved_pages": [
+        24,
+        58,
+        24,
+        54,
+        24
+      ],
+      "hit": true,
+      "reciprocal_rank": 0.5,
+      "answer": "6.0%",
+      "found": true,
+      "cited_pages": [
+        58
+      ],
+      "input_tokens": 1816,
+      "output_tokens": 20,
+      "correct": true,
+      "citation_precision": 1.0,
+      "seconds": 10.9
+    },
+    {
+      "id": "final_div",
+      "question": "What final dividend per share did the Board recommend?",
+      "answerable": true,
+      "expected_pages": [
+        8,
+        24,
+        325
+      ],
+      "retrieved_pages": [
+        8,
+        325,
+        238,
+        316,
+        8
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "answer": "The Board has recommended a final dividend of ₹31 per share.",
+      "found": true,
+      "cited_pages": [
+        8,
+        325,
+        238,
+        316,
+        8
+      ],
+      "input_tokens": 1650,
+      "output_tokens": 42,
+      "correct": true,
+      "citation_precision": 0.6,
+      "seconds": 19.0
+    },
+    {
+      "id": "total_div",
+      "question": "What is the total dividend per share for fiscal 2026?",
+      "answerable": true,
+      "expected_pages": [
+        8
+      ],
+      "retrieved_pages": [
+        325,
+        238,
+        36,
+        316,
+        95
+      ],
+      "hit": false,
+      "reciprocal_rank": 0.0,
+      "answer": "The total dividend per share for fiscal 2026 is ₹31.",
+      "found": true,
+      "cited_pages": [
+        325,
+        238,
+        36
+      ],
+      "input_tokens": 2138,
+      "output_tokens": 39,
+      "correct": false,
+      "citation_precision": 0.0,
+      "seconds": 23.5
+    },
+    {
+      "id": "ceo",
+      "question": "Who is the Chief Executive Officer and Managing Director of TCS?",
+      "answerable": true,
+      "expected_pages": [
+        7,
+        9,
+        39,
+        49,
+        101,
+        102,
+        112
+      ],
+      "retrieved_pages": [
+        112,
+        5,
+        54,
+        27,
+        106
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "answer": "K Krithivasan",
+      "found": true,
+      "cited_pages": [
+        112
+      ],
+      "input_tokens": 1857,
+      "output_tokens": 22,
+      "correct": true,
+      "citation_precision": 1.0,
+      "seconds": 19.3
+    },
+    {
+      "id": "chairman",
+      "question": "Who is the Chairman of TCS?",
+      "answerable": true,
+      "expected_pages": [
+        6,
+        8,
+        9,
+        19,
+        43,
+        46,
+        47,
+        49,
+        77,
+        82,
+        83,
+        88,
+        334
+      ],
+      "retrieved_pages": [
+        334,
+        333,
+        5,
+        334,
+        112
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "answer": "N Chandrasekaran",
+      "found": true,
+      "cited_pages": [
+        334,
+        334
+      ],
+      "input_tokens": 1677,
+      "output_tokens": 25,
+      "correct": true,
+      "citation_precision": 1.0,
+      "seconds": 16.5
+    },
+    {
+      "id": "cfo",
+      "question": "Who is the Chief Financial Officer of TCS?",
+      "answerable": true,
+      "expected_pages": [
+        6,
+        7,
+        39,
+        43,
+        84,
+        87,
+        102
+      ],
+      "retrieved_pages": [
+        24,
+        106,
+        5,
+        24,
+        258
+      ],
+      "hit": false,
+      "reciprocal_rank": 0.0,
+      "answer": "Not found in the uploaded documents.",
+      "found": false,
+      "cited_pages": [],
+      "input_tokens": 1875,
+      "output_tokens": 51,
+      "correct": false,
+      "citation_precision": null,
+      "seconds": 21.4
+    },
+    {
+      "id": "employees",
+      "question": "How many permanent employees are on the rolls of the company?",
+      "answerable": true,
+      "expected_pages": [
+        43,
+        108,
+        117,
+        119,
+        129
+      ],
+      "retrieved_pages": [
+        119,
+        108,
+        357,
+        129,
+        108
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "answer": "5,84,519",
+      "found": true,
+      "cited_pages": [
+        119,
+        108
+      ],
+      "input_tokens": 1560,
+      "output_tokens": 28,
+      "correct": true,
+      "citation_precision": 1.0,
+      "seconds": 18.2
+    },
+    {
+      "id": "attrition",
+      "question": "What was the voluntary attrition rate in IT services?",
+      "answerable": true,
+      "expected_pages": [
+        25,
+        55
+      ],
+      "retrieved_pages": [
+        108,
+        55,
+        29,
+        63,
+        357
+      ],
+      "hit": true,
+      "reciprocal_rank": 0.5,
+      "answer": "13.7% for FY 2026",
+      "found": true,
+      "cited_pages": [
+        108,
+        55
+      ],
+      "input_tokens": 1386,
+      "output_tokens": 37,
+      "correct": true,
+      "citation_precision": 0.5,
+      "seconds": 16.2
+    },
+    {
+      "id": "nationalities",
+      "question": "How many nationalities are represented in TCS's workforce?",
+      "answerable": true,
+      "expected_pages": [
+        25
+      ],
+      "retrieved_pages": [
+        25,
+        108,
+        55,
+        117,
+        319
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "answer": "149",
+      "found": true,
+      "cited_pages": [
+        25
+      ],
+      "input_tokens": 1850,
+      "output_tokens": 25,
+      "correct": true,
+      "citation_precision": 1.0,
+      "seconds": 20.9
+    },
+    {
+      "id": "tcv",
+      "question": "What was the total contract value of deals TCS signed in FY 2026?",
+      "answerable": true,
+      "expected_pages": [
+        5,
+        8,
+        23,
+        27
+      ],
+      "retrieved_pages": [
+        236,
+        263,
+        170,
+        24,
+        319
+      ],
+      "hit": false,
+      "reciprocal_rank": 0.0,
+      "answer": "Not found in the uploaded documents.",
+      "found": false,
+      "cited_pages": [],
+      "input_tokens": 1351,
+      "output_tokens": 57,
+      "correct": false,
+      "citation_precision": null,
+      "seconds": 18.0
+    },
+    {
+      "id": "ai_revenue",
+      "question": "What is TCS's annualised AI revenue?",
+      "answerable": true,
+      "expected_pages": [
+        5,
+        14,
+        23
+      ],
+      "retrieved_pages": [
+        5,
+        58,
+        8,
+        54,
+        58
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "answer": "US$ 2.3 billion",
+      "found": true,
+      "cited_pages": [
+        8
+      ],
+      "input_tokens": 1679,
+      "output_tokens": 20,
+      "correct": true,
+      "citation_precision": 0.0,
+      "seconds": 16.5
+    },
+    {
+      "id": "clients_100m",
+      "question": "How many clients contribute more than US$100 million in revenue?",
+      "answerable": true,
+      "expected_pages": [
+        8,
+        14,
+        23,
+        27
+      ],
+      "retrieved_pages": [
+        9,
+        230,
+        228,
+        231,
+        230
+      ],
+      "hit": false,
+      "reciprocal_rank": 0.0,
+      "answer": "130",
+      "found": true,
+      "cited_pages": [
+        9
+      ],
+      "input_tokens": 1893,
+      "output_tokens": 20,
+      "correct": false,
+      "citation_precision": 0.0,
+      "seconds": 16.3
+    },
+    {
+      "id": "mega_deals",
+      "question": "How many mega deals did TCS sign in the year?",
+      "answerable": true,
+      "expected_pages": [
+        8,
+        23
+      ],
+      "retrieved_pages": [
+        230,
+        263,
+        56,
+        359,
+        54
+      ],
+      "hit": false,
+      "reciprocal_rank": 0.0,
+      "answer": "Not found in the uploaded documents.",
+      "found": false,
+      "cited_pages": [],
+      "input_tokens": 1589,
+      "output_tokens": 51,
+      "correct": false,
+      "citation_precision": null,
+      "seconds": 19.2
+    },
+    {
+      "id": "auditor",
+      "question": "Which firm is TCS's statutory auditor?",
+      "answerable": true,
+      "expected_pages": [
+        4,
+        40,
+        68,
+        90
+      ],
+      "retrieved_pages": [
+        68,
+        90,
+        5,
+        27,
+        4
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "answer": "B S R & Co. LLP",
+      "found": true,
+      "cited_pages": [
+        68,
+        90
+      ],
+      "input_tokens": 1725,
+      "output_tokens": 22,
+      "correct": true,
+      "citation_precision": 1.0,
+      "seconds": 16.9
+    },
+    {
+      "id": "agm",
+      "question": "When will the thirty-first Annual General Meeting be held?",
+      "answerable": true,
+      "expected_pages": [
+        34,
+        93,
+        323
+      ],
+      "retrieved_pages": [
+        323,
+        88,
+        222,
+        324,
+        40
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "answer": "The thirty-first Annual General Meeting will be held on Tuesday, June 9, 2026, at 10:30 a.m. (IST) through Video Conferencing (VC)/Other Audio Visual Means (OAVM).",
+      "found": true,
+      "cited_pages": [
+        323,
+        324
+      ],
+      "input_tokens": 1565,
+      "output_tokens": 72,
+      "correct": true,
+      "citation_precision": 0.5,
+      "seconds": 21.0
+    },
+    {
+      "id": "coastal",
+      "question": "How much did TCS pay to acquire Coastal Cloud?",
+      "answerable": true,
+      "expected_pages": [
+        8,
+        233
+      ],
+      "retrieved_pages": [
+        237,
+        315,
+        178,
+        57,
+        178
+      ],
+      "hit": false,
+      "reciprocal_rank": 0.0,
+      "answer": "TCS paid $707 million (H6,386 crore) to acquire Coastal Cloud.",
+      "found": true,
+      "cited_pages": [
+        178,
+        237,
+        315
+      ],
+      "input_tokens": 1750,
+      "output_tokens": 44,
+      "correct": false,
+      "citation_precision": 0.0,
+      "seconds": 19.5
+    },
+    {
+      "id": "renewable",
+      "question": "What percentage of total energy consumed came from renewable energy?",
+      "answerable": true,
+      "expected_pages": [
+        8,
+        23,
+        31,
+        44,
+        111,
+        116,
+        133,
+        138
+      ],
+      "retrieved_pages": [
+        133,
+        133,
+        44,
+        31,
+        138
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "answer": "79%",
+      "found": true,
+      "cited_pages": [
+        133,
+        133,
+        44,
+        31,
+        138
+      ],
+      "input_tokens": 1945,
+      "output_tokens": 31,
+      "correct": true,
+      "citation_precision": 1.0,
+      "seconds": 21.2
+    },
+    {
+      "id": "csr",
+      "question": "What was TCS's global CSR spend?",
+      "answerable": true,
+      "expected_pages": [
+        23,
+        28
+      ],
+      "retrieved_pages": [
+        56,
+        5,
+        54,
+        27,
+        27
+      ],
+      "hit": false,
+      "reciprocal_rank": 0.0,
+      "answer": "Not found in the uploaded documents.",
+      "found": false,
+      "cited_pages": [],
+      "input_tokens": 1780,
+      "output_tokens": 50,
+      "correct": false,
+      "citation_precision": null,
+      "seconds": 20.0
+    },
+    {
+      "id": "roe",
+      "question": "What was TCS's return on equity?",
+      "answerable": true,
+      "expected_pages": [
+        23,
+        24
+      ],
+      "retrieved_pages": [
+        24,
+        24,
+        24,
+        58,
+        24
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "answer": "TCS's Return on Equity (ROE) for FY 2022 was 43.4%, FY 2023 was 46.9%, FY 2024 was 51.3%, FY 2025 was 52.2%, and FY 2026 was 51.4%.",
+      "found": true,
+      "cited_pages": [
+        24,
+        24
+      ],
+      "input_tokens": 1735,
+      "output_tokens": 107,
+      "correct": true,
+      "citation_precision": 1.0,
+      "seconds": 24.5
+    },
+    {
+      "id": "hypervault",
+      "question": "Which partner did TCS launch HyperVault with?",
+      "answerable": true,
+      "expected_pages": [
+        8,
+        9,
+        14,
+        20,
+        37,
+        51,
+        56,
+        264
+      ],
+      "retrieved_pages": [
+        37,
+        20,
+        8,
+        56,
+        57
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "answer": "TPG",
+      "found": true,
+      "cited_pages": [
+        20
+      ],
+      "input_tokens": 1640,
+      "output_tokens": 15,
+      "correct": true,
+      "citation_precision": 1.0,
+      "seconds": 12.5
+    },
+    {
+      "id": "nf_cricket",
+      "question": "Who won the cricket world cup?",
+      "answerable": false,
+      "expected_pages": [],
+      "retrieved_pages": [
+        19,
+        334,
+        334,
+        21,
+        231
+      ],
+      "answer": "Not found in the uploaded documents.",
+      "found": false,
+      "cited_pages": [],
+      "input_tokens": 1617,
+      "output_tokens": 48,
+      "correct": true,
+      "seconds": 17.1
+    },
+    {
+      "id": "nf_share_price",
+      "question": "What is TCS's share price today?",
+      "answerable": false,
+      "expected_pages": [],
+      "retrieved_pages": [
+        24,
+        24,
+        24,
+        106,
+        27
+      ],
+      "answer": "Not found in the uploaded documents.",
+      "found": false,
+      "cited_pages": [],
+      "input_tokens": 1722,
+      "output_tokens": 49,
+      "correct": true,
+      "seconds": 17.8
+    },
+    {
+      "id": "nf_infosys",
+      "question": "What was Infosys's net profit in FY 2026?",
+      "answerable": false,
+      "expected_pages": [],
+      "retrieved_pages": [
+        36,
+        58,
+        24,
+        8,
+        69
+      ],
+      "answer": "Not found in the uploaded documents.",
+      "found": false,
+      "cited_pages": [],
+      "input_tokens": 2172,
+      "output_tokens": 61,
+      "correct": true,
+      "seconds": 22.9
+    },
+    {
+      "id": "nf_2030",
+      "question": "What will TCS's revenue be in FY 2030?",
+      "answerable": false,
+      "expected_pages": [],
+      "retrieved_pages": [
+        58,
+        54,
+        24,
+        24,
+        24
+      ],
+      "answer": "Not found in the uploaded documents.",
+      "found": false,
+      "cited_pages": [],
+      "input_tokens": 1813,
+      "output_tokens": 54,
+      "correct": true,
+      "seconds": 16.9
+    },
+    {
+      "id": "nf_wipro",
+      "question": "What was Wipro's operating margin in FY 2026?",
+      "answerable": false,
+      "expected_pages": [],
+      "retrieved_pages": [
+        36,
+        69,
+        8,
+        69,
+        24
+      ],
+      "answer": "25.0%",
+      "found": true,
+      "cited_pages": [
+        69,
+        24
+      ],
+      "input_tokens": 2432,
+      "output_tokens": 29,
+      "correct": false,
+      "seconds": 20.3
+    },
+    {
+      "id": "nf_google",
+      "question": "Who is the CEO of Google?",
+      "answerable": false,
+      "expected_pages": [],
+      "retrieved_pages": [
+        9,
+        7,
+        7,
+        51,
+        322
+      ],
+      "answer": "Not found in the uploaded documents.",
+      "found": false,
+      "cited_pages": [],
+      "input_tokens": 1081,
+      "output_tokens": 54,
+      "correct": true,
+      "seconds": 13.4
+    }
+  ]
+}

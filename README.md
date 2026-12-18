@@ -14,3 +14,4 @@ Built step by step with Spec-Driven Development: see `docs/specs`, `docs/adr` an
    Try the LLM gateway (needs Ollama): `uv run python -m scripts.llm_demo`
 7. Start the API: `uv run uvicorn app.main:app --reload` and open http://localhost:8000/docs
 8. Ask from the command line: `uv run python -m scripts.ask "What was the revenue growth?"`
+9. Score FinSight on the golden set: `uv run python -m evals.run_evals --mode retrieval --label baseline`

@@ -1,0 +1,160 @@
+{
+  "label": "gpu",
+  "mode": "full",
+  "k": 5,
+  "summary": {
+    "questions": 5,
+    "hit@5": 0.6,
+    "MRR": 0.6,
+    "avg_seconds": 24.8,
+    "answer_accuracy": 0.6,
+    "not_found_accuracy": null,
+    "wrongly_not_found": 1,
+    "citation_precision": 0.542
+  },
+  "records": [
+    {
+      "id": "rev_growth",
+      "question": "What was TCS's revenue growth in FY 2026?",
+      "answerable": true,
+      "expected_pages": [
+        8,
+        23,
+        24,
+        58
+      ],
+      "retrieved_pages": [
+        58,
+        24,
+        24,
+        56,
+        54
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "answer": "TCS’ revenue grew 4.6% in FY 2026, compared to 6.0% in the prior year.",
+      "found": true,
+      "cited_pages": [
+        58
+      ],
+      "input_tokens": 1859,
+      "output_tokens": 46,
+      "correct": true,
+      "citation_precision": 1.0,
+      "seconds": 52.2
+    },
+    {
+      "id": "rev_total",
+      "question": "What was TCS's consolidated revenue for fiscal 2026?",
+      "answerable": true,
+      "expected_pages": [
+        8,
+        24,
+        58,
+        69
+      ],
+      "retrieved_pages": [
+        58,
+        58,
+        24,
+        24,
+        36
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "answer": "₹2,67,021 crore",
+      "found": true,
+      "cited_pages": [
+        58,
+        58,
+        36
+      ],
+      "input_tokens": 1925,
+      "output_tokens": 33,
+      "correct": false,
+      "citation_precision": 0.6666666666666666,
+      "seconds": 18.9
+    },
+    {
+      "id": "op_margin",
+      "question": "What was TCS's operating margin in FY 2026?",
+      "answerable": true,
+      "expected_pages": [
+        8,
+        24
+      ],
+      "retrieved_pages": [
+        24,
+        58,
+        24,
+        24,
+        58
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "answer": "25.0%",
+      "found": true,
+      "cited_pages": [
+        24,
+        58
+      ],
+      "input_tokens": 1728,
+      "output_tokens": 24,
+      "correct": true,
+      "citation_precision": 0.5,
+      "seconds": 19.9
+    },
+    {
+      "id": "net_income",
+      "question": "What was TCS's net income in FY 2026?",
+      "answerable": true,
+      "expected_pages": [
+        8
+      ],
+      "retrieved_pages": [
+        24,
+        24,
+        58,
+        24,
+        58
+      ],
+      "hit": false,
+      "reciprocal_rank": 0.0,
+      "answer": "₹52,820 H crore",
+      "found": true,
+      "cited_pages": [
+        58
+      ],
+      "input_tokens": 1862,
+      "output_tokens": 31,
+      "correct": true,
+      "citation_precision": 0.0,
+      "seconds": 14.6
+    },
+    {
+      "id": "ni_growth",
+      "question": "By how much did TCS's net income grow in FY 2026?",
+      "answerable": true,
+      "expected_pages": [
+        8
+      ],
+      "retrieved_pages": [
+        24,
+        24,
+        58,
+        24,
+        56
+      ],
+      "hit": false,
+      "reciprocal_rank": 0.0,
+      "answer": "Not found in the uploaded documents.",
+      "found": false,
+      "cited_pages": [],
+      "input_tokens": 1799,
+      "output_tokens": 69,
+      "correct": false,
+      "citation_precision": null,
+      "seconds": 18.4
+    }
+  ]
+}

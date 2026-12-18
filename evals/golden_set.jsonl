@@ -1,0 +1,32 @@
+{"id": "rev_growth", "question": "What was TCS's revenue growth in FY 2026?", "answerable": true, "expected_pages": [8, 23, 24, 36, 58], "must_include": ["4.6%"]}
+{"id": "rev_total", "question": "What was TCS's consolidated revenue for fiscal 2026?", "answerable": true, "expected_pages": [8, 24, 58, 69], "must_include": ["267,021"]}
+{"id": "op_margin", "question": "What was TCS's operating margin in FY 2026?", "answerable": true, "expected_pages": [8, 23, 24, 58], "must_include": ["25.0%"]}
+{"id": "net_income", "question": "What was TCS's net income in FY 2026?", "answerable": true, "expected_pages": [8, 35, 36, 58], "must_include": ["52,820"]}
+{"id": "ni_growth", "question": "By how much did TCS's net income grow in FY 2026?", "answerable": true, "expected_pages": [8, 58], "must_include": ["8.8%"]}
+{"id": "net_margin", "question": "What was TCS's net margin in FY 2026?", "answerable": true, "expected_pages": [5, 8, 58], "must_include": ["19.8%"]}
+{"id": "prior_growth", "question": "What was TCS's revenue growth in the previous year, FY 2025?", "answerable": true, "expected_pages": [58], "must_include": ["6.0%"]}
+{"id": "final_div", "question": "What final dividend per share did the Board recommend?", "answerable": true, "expected_pages": [8, 24, 325], "must_include": ["31"]}
+{"id": "total_div", "question": "What is the total dividend per share for fiscal 2026?", "answerable": true, "expected_pages": [8], "must_include": ["110"]}
+{"id": "ceo", "question": "Who is the Chief Executive Officer and Managing Director of TCS?", "answerable": true, "expected_pages": [7, 9, 39, 49, 101, 102, 112], "must_include": ["Krithivasan"]}
+{"id": "chairman", "question": "Who is the Chairman of TCS?", "answerable": true, "expected_pages": [6, 8, 9, 19, 43, 46, 47, 49, 77, 82, 83, 88, 334], "must_include": ["Chandrasekaran"]}
+{"id": "cfo", "question": "Who is the Chief Financial Officer of TCS?", "answerable": true, "expected_pages": [6, 7, 39, 43, 84, 87, 102], "must_include": ["Seksaria"]}
+{"id": "employees", "question": "How many permanent employees are on the rolls of the company?", "answerable": true, "expected_pages": [43, 108, 117, 119, 129], "must_include": ["5,84,519"]}
+{"id": "attrition", "question": "What was the voluntary attrition rate in IT services?", "answerable": true, "expected_pages": [25, 55], "must_include": ["13.7%"]}
+{"id": "nationalities", "question": "How many nationalities are represented in TCS's workforce?", "answerable": true, "expected_pages": [25], "must_include": ["149"]}
+{"id": "tcv", "question": "What was the total contract value of deals TCS signed in FY 2026?", "answerable": true, "expected_pages": [5, 8, 23, 27], "must_include": ["40"]}
+{"id": "ai_revenue", "question": "What is TCS's annualised AI revenue?", "answerable": true, "expected_pages": [5, 14, 23], "must_include": ["2.3"]}
+{"id": "clients_100m", "question": "How many clients contribute more than US$100 million in revenue?", "answerable": true, "expected_pages": [8, 14, 23, 27], "must_include": ["66"]}
+{"id": "mega_deals", "question": "How many mega deals did TCS sign in the year?", "answerable": true, "expected_pages": [8, 23], "must_include": ["5"]}
+{"id": "auditor", "question": "Which firm is TCS's statutory auditor?", "answerable": true, "expected_pages": [4, 40, 68, 90], "must_include": ["B S R"]}
+{"id": "agm", "question": "When will the thirty-first Annual General Meeting be held?", "answerable": true, "expected_pages": [34, 93, 323], "must_include": ["June 9, 2026"]}
+{"id": "coastal", "question": "How much did TCS pay to acquire Coastal Cloud?", "answerable": true, "expected_pages": [37, 178], "must_include": ["707"]}
+{"id": "renewable", "question": "What percentage of total energy consumed came from renewable energy?", "answerable": true, "expected_pages": [8, 23, 31, 44, 111, 116, 133, 138], "must_include": ["79%"]}
+{"id": "csr", "question": "What was TCS's global CSR spend?", "answerable": true, "expected_pages": [23, 28], "must_include": ["1,153"]}
+{"id": "roe", "question": "What was TCS's return on equity?", "answerable": true, "expected_pages": [23, 24], "must_include": ["51.4%"]}
+{"id": "hypervault", "question": "Which partner did TCS launch HyperVault with?", "answerable": true, "expected_pages": [8, 9, 14, 20, 37, 51, 56, 264], "must_include": ["TPG"]}
+{"id": "nf_cricket", "question": "Who won the cricket world cup?", "answerable": false, "expected_pages": [], "must_include": []}
+{"id": "nf_share_price", "question": "What is TCS's share price today?", "answerable": false, "expected_pages": [], "must_include": []}
+{"id": "nf_infosys", "question": "What was Infosys's net profit in FY 2026?", "answerable": false, "expected_pages": [], "must_include": []}
+{"id": "nf_2030", "question": "What will TCS's revenue be in FY 2030?", "answerable": false, "expected_pages": [], "must_include": []}
+{"id": "nf_wipro", "question": "What was Wipro's operating margin in FY 2026?", "answerable": false, "expected_pages": [], "must_include": []}
+{"id": "nf_google", "question": "Who is the CEO of Google?", "answerable": false, "expected_pages": [], "must_include": []}

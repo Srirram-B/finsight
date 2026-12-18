@@ -2,7 +2,7 @@
 
 The LLM is replaced by the fake one using FastAPI's dependency_overrides:
 "whenever an endpoint asks for get_llm_client, give it this fake instead".
-Note: like the other database tests, these empty the documents and chunks tables first.
+Note: these empty the documents and chunks tables first — in the TEST database (conftest.py).
 """
 
 import pymupdf

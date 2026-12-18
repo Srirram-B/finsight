@@ -1,7 +1,7 @@
 """Acceptance tests for Component 4 (spec 001: tests T3 and T5). Needs the database running and migrated.
 
-Note: these tests empty the documents and chunks tables before each test.
-Later we will give tests their own database so they never touch development data.
+Note: these tests empty the documents and chunks tables before each test — in the TEST database (conftest.py).
+
 """
 
 import pytest

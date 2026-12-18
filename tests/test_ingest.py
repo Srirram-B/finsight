@@ -1,6 +1,6 @@
 """Acceptance tests for Component 9, ingestion (spec 003: T8, T9). Needs the database running.
 
-Note: like the vector store tests, these empty the documents and chunks tables first.
+Note: these empty the documents and chunks tables first — in the TEST database (conftest.py).
 """
 
 import pymupdf
